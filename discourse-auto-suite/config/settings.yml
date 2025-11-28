@@ -1,0 +1,49 @@
+plugins:
+  auto_suite_enabled:
+    default: true
+    client: true
+
+  auto_suite_enable_auto_reply:
+    default: true
+
+  auto_suite_first_delay:
+    default: 30
+    min: 0
+    max: 600
+
+  auto_suite_reply_min:
+    default: 6
+    min: 1
+    max: 30
+
+  auto_suite_reply_max:
+    default: 12
+    min: 1
+    max: 30
+
+  auto_suite_reply_delay_min:
+    default: 30
+    min: 0
+    max: 600
+
+  auto_suite_reply_delay_max:
+    default: 90
+    min: 0
+    max: 600
+
+  auto_suite_enable_auto_views:
+    default: true
+
+  auto_suite_views_initial_delay:
+    default: 30
+    min: 0
+    max: 600
+
+  auto_suite_hourly_max_views:
+    default: 5000
+
+  auto_suite_hourly_min_inc:
+    default: 2
+
+  auto_suite_hourly_max_inc:
+    default: 4
